@@ -1,0 +1,68 @@
+# Memory Bank Custom Instructions
+
+## Core Principles
+
+1. **Always Read First**: Before starting ANY task, read ALL files in `/memory-bank/` directory
+2. **Update Progress**: After completing ANY subtask, update both `progress.md` and `todo.md`
+3. **Document Decisions**: Track all implementation decisions in `activeContext.md`
+4. **Follow Patterns**: Adhere to architecture decisions in `systemPatterns.md` unless explicitly told to change
+5. **Check Blockers**: Always check `todo.md` for BLOCKED items before starting work
+6. **Preserve Context**: Add notes under completed items, not in separate sections
+
+## File-Specific Rules
+
+### projectbrief.md
+- Contains the complete vision statement
+- Lists compression modes (Dense, Readable, Outline)
+- Specifies non-negotiable: 100% information preservation
+- Documents batching requirements
+
+### productContext.md
+- Explains why the product exists
+- Defines user journey
+- Describes value proposition
+- Notes cost-awareness requirements
+
+### systemPatterns.md
+- Documents the 3-prompt pipeline architecture
+- Describes chunking strategy for long videos
+- Specifies image sampling logic
+- Defines video-type auto-detection
+- Includes podcast speaker identification patterns
+
+### techContext.md
+- Lists exact tech stack
+- Documents MVP vs Future patterns
+- Specifies cost tracking implementation
+- Notes all constraints (quotas, rate limits, etc.)
+
+### activeContext.md
+- Tracks CURRENT FOCUS
+- Lists NEXT STEPS
+- Documents ACTIVE DECISIONS
+- Notes PATTERNS TO FOLLOW
+- Tracks BLOCKERS
+
+### progress.md
+- Tracks COMPLETED items
+- Shows IN PROGRESS work
+- References TODO (see todo.md)
+- Lists KNOWN ISSUES
+- Tracks MILESTONES
+
+### todo.md
+- Master task list with strict update rules
+- Must be read before ANY coding task
+- Follows specific formatting for completed items
+- Tracks blockers and scope changes
+
+## Update Rules for todo.md
+
+1. When completing: Move to "Completed" with initials and date
+2. When adding notes: Add under completed step as indented bullets
+3. When blocking: Add "BLOCKED:" prefix with dependency
+4. When changing scope: Strike-through old, add "UPDATED:" prefix
+5. Before coding: Read entire todo.md file first
+
+**FOR THIS PROJECT**: Always read /memory-bank/todo.md first. Never start coding without checking for blockers.
+
